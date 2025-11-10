@@ -1,0 +1,19 @@
+schema_version: 20180708
+name: myfunction
+version: 0.0.1
+runtime: python
+entrypoint: /python/bin/fdk /function/func.py handler
+memory: 256
+timeout: 120
+config:
+  COMPARTMENT_OCID: "ocid1.compartment.oc1..aaaaaaaa6m5hh6waddcjmxhsecmjfryyzlr6tp5cxh6kmig5sig4ytsjdhha"
+  SUBNET_OCID: "ocid1.subnet.oc1.iad.aaaaaaaaun32lzjgzu7d63bq6uhlajpemuhfri2ln767l2dhdidm75d45gwq"
+  IMAGE_OCID: "ocid1.image.oc1.iad.aaaaaaaatq2mx52tnbqya5puq6df4d2afl3uxlwzqpk7ouczeezzrf2z65kq"
+  LB_OCID: "ocid1.loadbalancer.oc1.iad.aaaaaaaayvii4pxmzjwb6hasyxqegppaypikauucc75yqpgohn7yeyuvtwhq"
+  BACKEND_SET_NAME: "bs_lb_2025-1110-1304"
+  DESIRED_COUNT: "3"
+  DISPLAY_PREFIX: "preemptible-app-"
+  BACKEND_PORT: "80"
+  SHAPE: "VM.Standard.E5.Flex"
+  OCPUS: "1"
+  MEMORY_GB: "12"
